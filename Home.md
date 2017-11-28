@@ -1,7 +1,5 @@
 # Welcome to the steganography wiki!
 
-- [Testing sample code](https://github.com/GSSecurity/steganography/wiki/Testing-sample-code)
-
 ## project manage
 
 Original: https://github.com/subc/steganography
