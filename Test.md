@@ -27,3 +27,5 @@ hide text to image
 read secret text from image
 Hello, this is testing code
 ```
+
+출력 결과 숨겨진 문자열이 나온 것을 확인할 수 있습니다.
